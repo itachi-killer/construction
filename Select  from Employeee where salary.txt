@@ -1,0 +1,21 @@
+Select * from Employeee where salary>5000;
+
+Select Department ,count(*) from Employee group by Department ;
+
+select Department ,count(*) from Employee Groupby department having Countt(*)> 5;
+
+
+Select Max(salary) from employee where salry < (sElect Max(salary) fom  employee);
+
+Select DISTINCT DEPARTMENT FROM EMPLOYEEE ;
+
+Select * from Employee where Manger_Id is Null;
+
+DELETE FROMEMPLOYEE whereid NOT IN (Select MIN(ID) from Employee GRoup by Column ,coulumn2);
+
+Select DISTINCT salary from Employee Order by salary DESC LIMIT n-1,1;
+
+
+vietual nodes used to save this idea
+
+
